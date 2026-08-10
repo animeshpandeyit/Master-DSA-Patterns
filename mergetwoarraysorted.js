@@ -64,7 +64,7 @@ function mergeTwoSortedArrays(arr1, arr2) {
     }
 
     // Copy remaining elements of arr2
-    while (j < arr2.length) {
+    while (j < arr2 .length) {
 
         result.push(arr2[j]);
         j++;
